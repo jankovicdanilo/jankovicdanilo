@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Danilo 👋
 
-<!--
-**jankovicdanilo/jankovicdanilo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer at InfoStream Ltd  
+Bachelor in Information Technologies  
 
-Here are some ideas to get you started:
+Focused on backend development and enterprise systems using .NET and Oracle databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Tech Stack
+- C#
+- ASP.NET Core (Web API / MVC)
+- Oracle SQL & PL/SQL
+- SQL Server
+- Entity Framework Core
+- Dapper
+- REST APIs
+- JWT Authentication
+
+---
+
+## 🏗 What I Work On
+- Backend systems
+- Database-driven applications
+- Clean and layered architecture
+- Enterprise-level solutions
+
+---
+
+## 📌 Featured Projects
+Check my pinned repositories below 👇
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/danilo-jankovic-3911a322a/
+- GitHub: https://github.com/jankovicdanilo
